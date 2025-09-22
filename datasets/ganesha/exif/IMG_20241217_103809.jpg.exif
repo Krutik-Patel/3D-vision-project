@@ -1,0 +1,12 @@
+{
+    "make": "iQOO",
+    "model": "I2127",
+    "width": 4080,
+    "height": 3060,
+    "projection_type": "perspective",
+    "focal_ratio": 0.6944444444444444,
+    "orientation": 1,
+    "capture_time": 1734431890.775,
+    "gps": {},
+    "camera": "v2 iqoo i2127 4080 3060 perspective 0.6944"
+}

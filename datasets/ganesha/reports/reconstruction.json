@@ -1,0 +1,871 @@
+{
+    "num_candidate_image_pairs": 660,
+    "reconstructions": [
+        {
+            "bootstrap": {
+                "image_pair": [
+                    "IMG_20241217_103705.jpg",
+                    "IMG_20241217_103715.jpg"
+                ],
+                "common_tracks": 2318,
+                "two_view_reconstruction": {
+                    "5_point_inliers": 2315,
+                    "plane_based_inliers": 760,
+                    "method": "5_point"
+                },
+                "triangulated_points": 2316,
+                "decision": "Success",
+                "memory_usage": 240230400
+            },
+            "grow": {
+                "steps": [
+                    {
+                        "image": "IMG_20241217_103713.jpg",
+                        "resection": {
+                            "num_common_points": 1286,
+                            "num_inliers": 1199
+                        },
+                        "memory_usage": 244703232,
+                        "triangulated_points": 780,
+                        "bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 7, Initial cost: 2.250509e+02, Final cost: 1.187492e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.003181,
+                                "run": 0.060992,
+                                "teardown": 0.00264
+                            }
+                        },
+                        "retriangulation": {
+                            "num_points_before": 3096,
+                            "num_points_after": 3095,
+                            "wall_time": 0.19153849800022726
+                        },
+                        "bundle_after_retriangulation": {
+                            "brief_report": "Ceres Solver Report: Iterations: 5, Initial cost: 1.392590e+02, Final cost: 1.343231e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.002419,
+                                "run": 0.047796,
+                                "teardown": 0.002439
+                            }
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103702.jpg",
+                        "resection": {
+                            "num_common_points": 1574,
+                            "num_inliers": 1519
+                        },
+                        "memory_usage": 248283136,
+                        "triangulated_points": 1243,
+                        "bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 8, Initial cost: 2.787042e+02, Final cost: 2.116737e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.003809,
+                                "run": 0.107586,
+                                "teardown": 0.004477
+                            }
+                        },
+                        "retriangulation": {
+                            "num_points_before": 4338,
+                            "num_points_after": 4336,
+                            "wall_time": 0.253904536999471
+                        },
+                        "bundle_after_retriangulation": {
+                            "brief_report": "Ceres Solver Report: Iterations: 11, Initial cost: 2.323464e+02, Final cost: 2.260969e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.004574,
+                                "run": 0.138167,
+                                "teardown": 0.004227
+                            }
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103658.jpg",
+                        "resection": {
+                            "num_common_points": 2176,
+                            "num_inliers": 2004
+                        },
+                        "memory_usage": 254652416,
+                        "triangulated_points": 752,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 5, Initial cost: 5.238836e+02, Final cost: 4.334075e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.012796,
+                                "run": 0.074878,
+                                "teardown": 0.005346
+                            },
+                            "num_interior_images": 5,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103710.jpg",
+                        "resection": {
+                            "num_common_points": 2092,
+                            "num_inliers": 1733
+                        },
+                        "memory_usage": 259547136,
+                        "triangulated_points": 761,
+                        "bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 8, Initial cost: 6.427023e+02, Final cost: 4.060094e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.007398,
+                                "run": 0.164925,
+                                "teardown": 0.006797
+                            }
+                        },
+                        "retriangulation": {
+                            "num_points_before": 5848,
+                            "num_points_after": 5841,
+                            "wall_time": 0.34657472300023073
+                        },
+                        "bundle_after_retriangulation": {
+                            "brief_report": "Ceres Solver Report: Iterations: 9, Initial cost: 4.628373e+02, Final cost: 4.460590e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.008143,
+                                "run": 0.181379,
+                                "teardown": 0.006831
+                            }
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103718.jpg",
+                        "resection": {
+                            "num_common_points": 1929,
+                            "num_inliers": 1891
+                        },
+                        "memory_usage": 264900608,
+                        "triangulated_points": 796,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 5, Initial cost: 5.268888e+02, Final cost: 4.829099e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.018285,
+                                "run": 0.106194,
+                                "teardown": 0.010437
+                            },
+                            "num_interior_images": 7,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103721.jpg",
+                        "resection": {
+                            "num_common_points": 1583,
+                            "num_inliers": 1486
+                        },
+                        "memory_usage": 269443072,
+                        "triangulated_points": 445,
+                        "bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 101, Initial cost: 7.127419e+02, Final cost: 6.147726e+02, Termination: NO_CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.008009,
+                                "run": 1.962216,
+                                "teardown": 0.010945
+                            }
+                        },
+                        "retriangulation": {
+                            "num_points_before": 7082,
+                            "num_points_after": 7076,
+                            "wall_time": 0.4690185310009838
+                        },
+                        "bundle_after_retriangulation": {
+                            "brief_report": "Ceres Solver Report: Iterations: 51, Initial cost: 6.598874e+02, Final cost: 6.345563e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.008203,
+                                "run": 1.119787,
+                                "teardown": 0.009093
+                            }
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103649.jpg",
+                        "resection": {
+                            "num_common_points": 1546,
+                            "num_inliers": 1445
+                        },
+                        "memory_usage": 274235392,
+                        "triangulated_points": 384,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 7.289066e+02, Final cost: 6.574160e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.020236,
+                                "run": 0.125896,
+                                "teardown": 0.01053
+                            },
+                            "num_interior_images": 9,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103843.jpg",
+                        "resection": {
+                            "num_common_points": 1598,
+                            "num_inliers": 1517
+                        },
+                        "memory_usage": 275599360,
+                        "triangulated_points": 1319,
+                        "bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 101, Initial cost: 8.563163e+02, Final cost: 7.936628e+02, Termination: NO_CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.012732,
+                                "run": 2.516578,
+                                "teardown": 0.012379
+                            }
+                        },
+                        "retriangulation": {
+                            "num_points_before": 8779,
+                            "num_points_after": 8762,
+                            "wall_time": 0.5510695159991883
+                        },
+                        "bundle_after_retriangulation": {
+                            "brief_report": "Ceres Solver Report: Iterations: 101, Initial cost: 8.369357e+02, Final cost: 8.077584e+02, Termination: NO_CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.010662,
+                                "run": 2.505538,
+                                "teardown": 0.01181
+                            }
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103724.jpg",
+                        "resection": {
+                            "num_common_points": 1518,
+                            "num_inliers": 1461
+                        },
+                        "memory_usage": 283131904,
+                        "triangulated_points": 722,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 5, Initial cost: 8.581294e+02, Final cost: 8.229501e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.025891,
+                                "run": 0.179102,
+                                "teardown": 0.016726
+                            },
+                            "num_interior_images": 11,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103727.jpg",
+                        "resection": {
+                            "num_common_points": 1388,
+                            "num_inliers": 1306
+                        },
+                        "memory_usage": 287629312,
+                        "triangulated_points": 448,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 9.485501e+02, Final cost: 8.881159e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.02654,
+                                "run": 0.165116,
+                                "teardown": 0.018942
+                            },
+                            "num_interior_images": 12,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103846.jpg",
+                        "resection": {
+                            "num_common_points": 1302,
+                            "num_inliers": 1218
+                        },
+                        "memory_usage": 290869248,
+                        "triangulated_points": 344,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 10, Initial cost: 1.025081e+03, Final cost: 9.603886e+02, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.032883,
+                                "run": 0.281814,
+                                "teardown": 0.018405
+                            },
+                            "num_interior_images": 13,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103729.jpg",
+                        "resection": {
+                            "num_common_points": 1203,
+                            "num_inliers": 1125
+                        },
+                        "memory_usage": 293302272,
+                        "triangulated_points": 862,
+                        "bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 101, Initial cost: 1.150284e+03, Final cost: 1.111959e+03, Termination: NO_CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.014856,
+                                "run": 3.488621,
+                                "teardown": 0.020107
+                            }
+                        },
+                        "retriangulation": {
+                            "num_points_before": 11137,
+                            "num_points_after": 11094,
+                            "wall_time": 0.7473556420009118
+                        },
+                        "bundle_after_retriangulation": {
+                            "brief_report": "Ceres Solver Report: Iterations: 93, Initial cost: 1.180600e+03, Final cost: 1.138248e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.020679,
+                                "run": 3.106448,
+                                "teardown": 0.016655
+                            }
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103736.jpg",
+                        "resection": {
+                            "num_common_points": 1290,
+                            "num_inliers": 1159
+                        },
+                        "memory_usage": 301563904,
+                        "triangulated_points": 229,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 1.151871e+03, Final cost: 1.102767e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.034829,
+                                "run": 0.192656,
+                                "teardown": 0.018562
+                            },
+                            "num_interior_images": 15,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103738.jpg",
+                        "resection": {
+                            "num_common_points": 1234,
+                            "num_inliers": 1169
+                        },
+                        "memory_usage": 301563904,
+                        "triangulated_points": 873,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 1.196640e+03, Final cost: 1.162685e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.035559,
+                                "run": 0.204207,
+                                "teardown": 0.020753
+                            },
+                            "num_interior_images": 16,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103744.jpg",
+                        "resection": {
+                            "num_common_points": 1272,
+                            "num_inliers": 1141
+                        },
+                        "memory_usage": 303198208,
+                        "triangulated_points": 542,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 1.257381e+03, Final cost: 1.214531e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.039567,
+                                "run": 0.22346,
+                                "teardown": 0.02245
+                            },
+                            "num_interior_images": 17,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103746.jpg",
+                        "resection": {
+                            "num_common_points": 1433,
+                            "num_inliers": 1325
+                        },
+                        "memory_usage": 306171904,
+                        "triangulated_points": 1061,
+                        "bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 101, Initial cost: 1.442415e+03, Final cost: 1.384180e+03, Termination: NO_CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.020031,
+                                "run": 4.278757,
+                                "teardown": 0.02439
+                            }
+                        },
+                        "retriangulation": {
+                            "num_points_before": 13798,
+                            "num_points_after": 13754,
+                            "wall_time": 0.9498714729998028
+                        },
+                        "bundle_after_retriangulation": {
+                            "brief_report": "Ceres Solver Report: Iterations: 35, Initial cost: 1.487736e+03, Final cost: 1.437870e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.022671,
+                                "run": 1.64483,
+                                "teardown": 0.020086
+                            }
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103752.jpg",
+                        "resection": {
+                            "num_common_points": 1269,
+                            "num_inliers": 1165
+                        },
+                        "memory_usage": 316112896,
+                        "triangulated_points": 488,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 6, Initial cost: 1.425502e+03, Final cost: 1.379525e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.047611,
+                                "run": 0.33569,
+                                "teardown": 0.025542
+                            },
+                            "num_interior_images": 19,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103834.jpg",
+                        "resection": {
+                            "num_common_points": 1294,
+                            "num_inliers": 1214
+                        },
+                        "memory_usage": 316112896,
+                        "triangulated_points": 336,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 6, Initial cost: 1.509231e+03, Final cost: 1.446166e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.051764,
+                                "run": 0.325368,
+                                "teardown": 0.027721
+                            },
+                            "num_interior_images": 20,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103749.jpg",
+                        "resection": {
+                            "num_common_points": 1286,
+                            "num_inliers": 1234
+                        },
+                        "memory_usage": 316448768,
+                        "triangulated_points": 580,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 8, Initial cost: 1.557387e+03, Final cost: 1.522292e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.046414,
+                                "run": 0.389184,
+                                "teardown": 0.028811
+                            },
+                            "num_interior_images": 21,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103823.jpg",
+                        "resection": {
+                            "num_common_points": 1249,
+                            "num_inliers": 1182
+                        },
+                        "memory_usage": 319422464,
+                        "triangulated_points": 682,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 1.626910e+03, Final cost: 1.589737e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.048082,
+                                "run": 0.308089,
+                                "teardown": 0.030909
+                            },
+                            "num_interior_images": 22,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103755.jpg",
+                        "resection": {
+                            "num_common_points": 1334,
+                            "num_inliers": 1233
+                        },
+                        "memory_usage": 327053312,
+                        "triangulated_points": 822,
+                        "bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 101, Initial cost: 1.838138e+03, Final cost: 1.795492e+03, Termination: NO_CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.025302,
+                                "run": 5.207552,
+                                "teardown": 0.028561
+                            }
+                        },
+                        "retriangulation": {
+                            "num_points_before": 16660,
+                            "num_points_after": 16572,
+                            "wall_time": 1.0991043689991784
+                        },
+                        "bundle_after_retriangulation": {
+                            "brief_report": "Ceres Solver Report: Iterations: 24, Initial cost: 1.885290e+03, Final cost: 1.832573e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.027008,
+                                "run": 1.4488,
+                                "teardown": 0.025433
+                            }
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103804.jpg",
+                        "resection": {
+                            "num_common_points": 1340,
+                            "num_inliers": 1259
+                        },
+                        "memory_usage": 339251200,
+                        "triangulated_points": 531,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 5, Initial cost: 1.803286e+03, Final cost: 1.749958e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.055149,
+                                "run": 0.365185,
+                                "teardown": 0.035118
+                            },
+                            "num_interior_images": 24,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103826.jpg",
+                        "resection": {
+                            "num_common_points": 1277,
+                            "num_inliers": 1234
+                        },
+                        "memory_usage": 339251200,
+                        "triangulated_points": 715,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 5, Initial cost: 1.839578e+03, Final cost: 1.814064e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.060373,
+                                "run": 0.370966,
+                                "teardown": 0.034038
+                            },
+                            "num_interior_images": 25,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103837.jpg",
+                        "resection": {
+                            "num_common_points": 1212,
+                            "num_inliers": 1165
+                        },
+                        "memory_usage": 339251200,
+                        "triangulated_points": 446,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 7, Initial cost: 1.909467e+03, Final cost: 1.881448e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.058881,
+                                "run": 0.455712,
+                                "teardown": 0.035502
+                            },
+                            "num_interior_images": 26,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103813.jpg",
+                        "resection": {
+                            "num_common_points": 1182,
+                            "num_inliers": 1092
+                        },
+                        "memory_usage": 345219072,
+                        "triangulated_points": 592,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 5, Initial cost: 1.981654e+03, Final cost: 1.946680e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.059072,
+                                "run": 0.415992,
+                                "teardown": 0.038079
+                            },
+                            "num_interior_images": 27,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103646.jpg",
+                        "resection": {
+                            "num_common_points": 1169,
+                            "num_inliers": 1106
+                        },
+                        "memory_usage": 345759744,
+                        "triangulated_points": 514,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 2.060325e+03, Final cost: 2.023474e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.066559,
+                                "run": 0.370495,
+                                "teardown": 0.036811
+                            },
+                            "num_interior_images": 28,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103731.jpg",
+                        "resection": {
+                            "num_common_points": 1089,
+                            "num_inliers": 1037
+                        },
+                        "memory_usage": 348192768,
+                        "triangulated_points": 426,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 2.121464e+03, Final cost: 2.091300e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.065848,
+                                "run": 0.391062,
+                                "teardown": 0.03939
+                            },
+                            "num_interior_images": 29,
+                            "num_boundary_images": 0,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103807.jpg",
+                        "resection": {
+                            "num_common_points": 1050,
+                            "num_inliers": 980
+                        },
+                        "memory_usage": 349261824,
+                        "triangulated_points": 525,
+                        "bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 101, Initial cost: 2.381058e+03, Final cost: 2.338227e+03, Termination: NO_CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.033588,
+                                "run": 6.779862,
+                                "teardown": 0.037153
+                            }
+                        },
+                        "retriangulation": {
+                            "num_points_before": 20318,
+                            "num_points_after": 20207,
+                            "wall_time": 1.3193088299994997
+                        },
+                        "bundle_after_retriangulation": {
+                            "brief_report": "Ceres Solver Report: Iterations: 41, Initial cost: 2.438577e+03, Final cost: 2.373787e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.03408,
+                                "run": 2.812752,
+                                "teardown": 0.030612
+                            }
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103800.jpg",
+                        "resection": {
+                            "num_common_points": 1048,
+                            "num_inliers": 977
+                        },
+                        "memory_usage": 364523520,
+                        "triangulated_points": 488,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 5, Initial cost: 2.277202e+03, Final cost: 2.245655e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.05977,
+                                "run": 0.480748,
+                                "teardown": 0.037199
+                            },
+                            "num_interior_images": 30,
+                            "num_boundary_images": 1,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103817.jpg",
+                        "resection": {
+                            "num_common_points": 1008,
+                            "num_inliers": 951
+                        },
+                        "memory_usage": 364523520,
+                        "triangulated_points": 754,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 2.332242e+03, Final cost: 2.305062e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.056193,
+                                "run": 0.416902,
+                                "teardown": 0.040466
+                            },
+                            "num_interior_images": 30,
+                            "num_boundary_images": 2,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103740.jpg",
+                        "resection": {
+                            "num_common_points": 928,
+                            "num_inliers": 883
+                        },
+                        "memory_usage": 364523520,
+                        "triangulated_points": 304,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 2.395809e+03, Final cost: 2.368170e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.060336,
+                                "run": 0.418075,
+                                "teardown": 0.044364
+                            },
+                            "num_interior_images": 30,
+                            "num_boundary_images": 3,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103819.jpg",
+                        "resection": {
+                            "num_common_points": 912,
+                            "num_inliers": 829
+                        },
+                        "memory_usage": 364523520,
+                        "triangulated_points": 518,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 5, Initial cost: 2.439174e+03, Final cost: 2.414137e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.063822,
+                                "run": 0.51038,
+                                "teardown": 0.045028
+                            },
+                            "num_interior_images": 30,
+                            "num_boundary_images": 4,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103809.jpg",
+                        "resection": {
+                            "num_common_points": 836,
+                            "num_inliers": 783
+                        },
+                        "memory_usage": 364523520,
+                        "triangulated_points": 883,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 2.472003e+03, Final cost: 2.452874e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.072382,
+                                "run": 0.429927,
+                                "teardown": 0.048342
+                            },
+                            "num_interior_images": 30,
+                            "num_boundary_images": 5,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103831.jpg",
+                        "resection": {
+                            "num_common_points": 800,
+                            "num_inliers": 754
+                        },
+                        "memory_usage": 364523520,
+                        "triangulated_points": 349,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 2.526910e+03, Final cost: 2.502378e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.060705,
+                                "run": 0.490914,
+                                "teardown": 0.051233
+                            },
+                            "num_interior_images": 30,
+                            "num_boundary_images": 6,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103653.jpg",
+                        "resection": {
+                            "num_common_points": 747,
+                            "num_inliers": 686
+                        },
+                        "memory_usage": 365219840,
+                        "triangulated_points": 261,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 2.518691e+03, Final cost: 2.492731e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.063744,
+                                "run": 0.426525,
+                                "teardown": 0.046331
+                            },
+                            "num_interior_images": 30,
+                            "num_boundary_images": 7,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103839.jpg",
+                        "resection": {
+                            "num_common_points": 688,
+                            "num_inliers": 628
+                        },
+                        "memory_usage": 365219840,
+                        "triangulated_points": 332,
+                        "local_bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 5, Initial cost: 2.573779e+03, Final cost: 2.556587e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.059542,
+                                "run": 0.480404,
+                                "teardown": 0.049093
+                            },
+                            "num_interior_images": 30,
+                            "num_boundary_images": 8,
+                            "num_other_images": 0
+                        }
+                    },
+                    {
+                        "image": "IMG_20241217_103848.jpg",
+                        "resection": {
+                            "num_common_points": 510,
+                            "num_inliers": 449
+                        },
+                        "memory_usage": 366161920,
+                        "triangulated_points": 255,
+                        "bundle": {
+                            "brief_report": "Ceres Solver Report: Iterations: 4, Initial cost: 2.945233e+03, Final cost: 2.922157e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.046921,
+                                "run": 0.739178,
+                                "teardown": 0.050786
+                            }
+                        },
+                        "retriangulation": {
+                            "num_points_before": 24346,
+                            "num_points_after": 24233,
+                            "wall_time": 1.5425156140008767
+                        },
+                        "bundle_after_retriangulation": {
+                            "brief_report": "Ceres Solver Report: Iterations: 93, Initial cost: 3.062102e+03, Final cost: 2.973241e+03, Termination: CONVERGENCE",
+                            "wall_times": {
+                                "setup": 0.04263,
+                                "run": 7.453772,
+                                "teardown": 0.036541
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    ],
+    "wall_times": {
+        "compute_image_pairs": 1.2374246199997287,
+        "compute_reconstructions": 74.47404763099985
+    },
+    "not_reconstructed_images": []
+}

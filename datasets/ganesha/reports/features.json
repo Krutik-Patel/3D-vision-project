@@ -1,0 +1,200 @@
+{
+    "wall_time": 7.335610647000067,
+    "image_reports": [
+        {
+            "image": "IMG_20241217_103752.jpg",
+            "num_features": 5303,
+            "wall_time": 1.672037824999279
+        },
+        {
+            "image": "IMG_20241217_103746.jpg",
+            "num_features": 5334,
+            "wall_time": 1.6197707549999905
+        },
+        {
+            "image": "IMG_20241217_103736.jpg",
+            "num_features": 5407,
+            "wall_time": 1.5128475479996268
+        },
+        {
+            "image": "IMG_20241217_103819.jpg",
+            "num_features": 5007,
+            "wall_time": 1.5736124670002027
+        },
+        {
+            "image": "IMG_20241217_103715.jpg",
+            "num_features": 5297,
+            "wall_time": 1.6860404889994243
+        },
+        {
+            "image": "IMG_20241217_103755.jpg",
+            "num_features": 5224,
+            "wall_time": 1.6427824319998763
+        },
+        {
+            "image": "IMG_20241217_103724.jpg",
+            "num_features": 5125,
+            "wall_time": 1.6815381269989302
+        },
+        {
+            "image": "IMG_20241217_103839.jpg",
+            "num_features": 4948,
+            "wall_time": 1.6107115850008995
+        },
+        {
+            "image": "IMG_20241217_103831.jpg",
+            "num_features": 5030,
+            "wall_time": 1.402593748000072
+        },
+        {
+            "image": "IMG_20241217_103749.jpg",
+            "num_features": 5149,
+            "wall_time": 1.402009691000785
+        },
+        {
+            "image": "IMG_20241217_103710.jpg",
+            "num_features": 5481,
+            "wall_time": 1.4937784030007606
+        },
+        {
+            "image": "IMG_20241217_103826.jpg",
+            "num_features": 5117,
+            "wall_time": 1.5230507320011384
+        },
+        {
+            "image": "IMG_20241217_103809.jpg",
+            "num_features": 4969,
+            "wall_time": 1.5011733209994418
+        },
+        {
+            "image": "IMG_20241217_103834.jpg",
+            "num_features": 5409,
+            "wall_time": 1.5195055839994893
+        },
+        {
+            "image": "IMG_20241217_103705.jpg",
+            "num_features": 5204,
+            "wall_time": 1.5164084280004317
+        },
+        {
+            "image": "IMG_20241217_103713.jpg",
+            "num_features": 5314,
+            "wall_time": 1.4978852639997058
+        },
+        {
+            "image": "IMG_20241217_103823.jpg",
+            "num_features": 5339,
+            "wall_time": 1.420845795999412
+        },
+        {
+            "image": "IMG_20241217_103848.jpg",
+            "num_features": 4937,
+            "wall_time": 1.3520616540008632
+        },
+        {
+            "image": "IMG_20241217_103837.jpg",
+            "num_features": 5170,
+            "wall_time": 1.3544051560002117
+        },
+        {
+            "image": "IMG_20241217_103646.jpg",
+            "num_features": 4939,
+            "wall_time": 1.3839022840002144
+        },
+        {
+            "image": "IMG_20241217_103738.jpg",
+            "num_features": 5265,
+            "wall_time": 1.515535071001068
+        },
+        {
+            "image": "IMG_20241217_103653.jpg",
+            "num_features": 5028,
+            "wall_time": 1.5077194700006658
+        },
+        {
+            "image": "IMG_20241217_103658.jpg",
+            "num_features": 5505,
+            "wall_time": 1.4811140290003095
+        },
+        {
+            "image": "IMG_20241217_103744.jpg",
+            "num_features": 5360,
+            "wall_time": 1.5128310579984827
+        },
+        {
+            "image": "IMG_20241217_103727.jpg",
+            "num_features": 5282,
+            "wall_time": 1.331630323000354
+        },
+        {
+            "image": "IMG_20241217_103649.jpg",
+            "num_features": 5310,
+            "wall_time": 1.3793654619985318
+        },
+        {
+            "image": "IMG_20241217_103817.jpg",
+            "num_features": 5093,
+            "wall_time": 1.368281497998396
+        },
+        {
+            "image": "IMG_20241217_103804.jpg",
+            "num_features": 5504,
+            "wall_time": 1.3467902409993258
+        },
+        {
+            "image": "IMG_20241217_103718.jpg",
+            "num_features": 5342,
+            "wall_time": 1.3527113870004541
+        },
+        {
+            "image": "IMG_20241217_103721.jpg",
+            "num_features": 5126,
+            "wall_time": 1.382803894000972
+        },
+        {
+            "image": "IMG_20241217_103731.jpg",
+            "num_features": 5131,
+            "wall_time": 1.3665663249994395
+        },
+        {
+            "image": "IMG_20241217_103846.jpg",
+            "num_features": 5166,
+            "wall_time": 1.3649349589995836
+        },
+        {
+            "image": "IMG_20241217_103807.jpg",
+            "num_features": 5223,
+            "wall_time": 1.2397278119988187
+        },
+        {
+            "image": "IMG_20241217_103800.jpg",
+            "num_features": 5015,
+            "wall_time": 1.2316696409998258
+        },
+        {
+            "image": "IMG_20241217_103740.jpg",
+            "num_features": 5058,
+            "wall_time": 1.2597699030011427
+        },
+        {
+            "image": "IMG_20241217_103813.jpg",
+            "num_features": 5334,
+            "wall_time": 1.2372959820004326
+        },
+        {
+            "image": "IMG_20241217_103843.jpg",
+            "num_features": 5387,
+            "wall_time": 1.1996468170000298
+        },
+        {
+            "image": "IMG_20241217_103729.jpg",
+            "num_features": 5257,
+            "wall_time": 1.238237563000439
+        },
+        {
+            "image": "IMG_20241217_103702.jpg",
+            "num_features": 5302,
+            "wall_time": 1.253066385999773
+        }
+    ]
+}

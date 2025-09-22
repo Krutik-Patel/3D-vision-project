@@ -1,0 +1,10 @@
+{
+    "v2 iqoo i2127 4080 3060 perspective 0.6944": {
+        "projection_type": "perspective",
+        "width": 4080,
+        "height": 3060,
+        "focal": 0.6944444444444444,
+        "k1": 0.0,
+        "k2": 0.0
+    }
+}
